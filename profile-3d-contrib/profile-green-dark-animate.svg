@@ -3292,14 +3292,24 @@ fill-opacity: 0.5;
 <animate attributeName="height" dur="3s" repeatCount="1" values="2.6;64.74"/>
 </rect>
 </g>
-<g transform="translate(1120 768.22)">
-<animateTransform attributeName="transform" dur="3s" repeatCount="1" type="translate" values="1120 789.26;1120 768.22"/>
-<rect class="cont-top-1" height="18" stroke="none" transform="skewY(-30) skewX(40.89) scale(1 1.15)" width="18" x="0" y="0"/>
-<rect class="cont-left-1" height="20.82" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0">
-<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;20.82"/>
+<g transform="translate(1120 749.12)">
+<animateTransform attributeName="transform" dur="3s" repeatCount="1" type="translate" values="1120 789.26;1120 749.12"/>
+<rect class="cont-top-2" height="18" stroke="none" transform="skewY(-30) skewX(40.89) scale(1 1.15)" width="18" x="0" y="0"/>
+<rect class="cont-left-2" height="37.36" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0">
+<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;37.36"/>
 </rect>
-<rect class="cont-right-1" height="20.82" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0">
-<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;20.82"/>
+<rect class="cont-right-2" height="37.36" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0">
+<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;37.36"/>
+</rect>
+</g>
+<g transform="translate(1100 739.86)">
+<animateTransform attributeName="transform" dur="3s" repeatCount="1" type="translate" values="1100 800.81;1100 739.86"/>
+<rect class="cont-top-2" height="18" stroke="none" transform="skewY(-30) skewX(40.89) scale(1 1.15)" width="18" x="0" y="0"/>
+<rect class="cont-left-2" height="55.38" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0">
+<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;55.38"/>
+</rect>
+<rect class="cont-right-2" height="55.38" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0">
+<animate attributeName="height" dur="3s" repeatCount="1" values="2.6;55.38"/>
 </rect>
 </g>
 </g>
@@ -3348,14 +3358,14 @@ fill-opacity: 0.5;
 <line class="stroke-weak" style="stroke-dasharray:4 4;stroke-width:1px" x1="0" x2="0" y1="-31.2" y2="-156"/>
 <text class="fill-fg" dominant-baseline="middle" font-size="20.8px" text-anchor="middle" x="0" y="-182.52">
 Commit
-<title>2147</title>
+<title>2182</title>
 </text>
 </g>
 <g class="axis">
 <line class="stroke-weak" style="stroke-dasharray:4 4;stroke-width:1px" x1="29.67" x2="148.36" y1="-9.64" y2="-48.21"/>
 <text class="fill-fg" dominant-baseline="middle" font-size="20.8px" text-anchor="middle" x="185.46" y="-56.4">
 Issue
-<title>73</title>
+<title>75</title>
 </text>
 </g>
 <g class="axis">
@@ -3369,7 +3379,7 @@ PullReq
 <line class="stroke-weak" style="stroke-dasharray:4 4;stroke-width:1px" x1="-18.34" x2="-91.69" y1="25.24" y2="126.21"/>
 <text class="fill-fg" dominant-baseline="middle" font-size="20.8px" text-anchor="middle" x="-114.62" y="147.66">
 Review
-<title>28</title>
+<title>34</title>
 </text>
 </g>
 <g class="axis">
@@ -3379,8 +3389,8 @@ Repo
 <title>39</title>
 </text>
 </g>
-<polygon class="radar" points="0,-135.15 84.96,-27.61 52.06,71.66 -44.88,61.77 -76.88,-24.98">
-<animate attributeName="points" dur="3s" repeatCount="1" values="0,-24.96 23.74,-7.71 14.67,20.19 -14.67,20.19 -23.74,-7.71;0,-135.15 84.96,-27.61 52.06,71.66 -44.88,61.77 -76.88,-24.98"/>
+<polygon class="radar" points="0,-135.37 85.31,-27.72 52.06,71.66 -46.42,63.9 -76.88,-24.98">
+<animate attributeName="points" dur="3s" repeatCount="1" values="0,-24.96 23.74,-7.71 14.67,20.19 -14.67,20.19 -23.74,-7.71;0,-135.37 85.31,-27.72 52.06,71.66 -46.42,63.9 -76.88,-24.98"/>
 </polygon>
 </g>
 <g transform="translate(40, 520)">
@@ -3429,27 +3439,27 @@ other
 </text>
 </g>
 <g transform="translate(130, 130)">
-<path class="stroke-bg" d="M0,-117 A117,117,0,0,1,84.91102,80.49297 L47.172787,44.71832 A65,65,0,0,0,0,-65 z" fill="#dea584" stroke-width="2px">
-<title>Rust 796</title>
+<path class="stroke-bg" d="M0,-117 A117,117,0,0,1,80.1313,85.25242 L44.517387,47.362457 A65,65,0,0,0,0,-65 z" fill="#dea584" stroke-width="2px">
+<title>Rust 829</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0.2;0.4;0.6;0.8;1;1;1;1;1;1"/>
 </path>
-<path class="stroke-bg" d="M84.91102,80.49297 A117,117,0,0,1,16.550695,115.82346 L9.194831,64.34637 A65,65,0,0,0,47.172787,44.71832 z" fill="#239dad" stroke-width="2px">
+<path class="stroke-bg" d="M80.1313,85.25242 A117,117,0,0,1,11.101231,116.47215 L6.1673503,64.70675 A65,65,0,0,0,44.517387,47.362457 z" fill="#239dad" stroke-width="2px">
 <title>Typst 229</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0;0.2;0.4;0.6;0.8;1;1;1;1;1"/>
 </path>
-<path class="stroke-bg" d="M16.550695,115.82346 A117,117,0,0,1,-43.922432,108.4427 L-24.40135,60.245945 A65,65,0,0,0,9.194831,64.34637 z" fill="#3D6117" stroke-width="2px">
+<path class="stroke-bg" d="M11.101231,116.47215 A117,117,0,0,1,-48.05965,106.67366 L-26.699806,59.263145 A65,65,0,0,0,6.1673503,64.70675 z" fill="#3D6117" stroke-width="2px">
 <title>TeX 180</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0;0;0.2;0.4;0.6;0.8;1;1;1;1"/>
 </path>
-<path class="stroke-bg" d="M-43.922432,108.4427 A117,117,0,0,1,-72.267494,92.01309 L-40.14861,51.118385 A65,65,0,0,0,-24.40135,60.245945 z" fill="#6e4a7e" stroke-width="2px">
+<path class="stroke-bg" d="M-48.05965,106.67366 A117,117,0,0,1,-75.349434,89.506775 L-41.860798,49.725986 A65,65,0,0,0,-26.699806,59.263145 z" fill="#6e4a7e" stroke-width="2px">
 <title>Elixir 96</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0;0;0;0.2;0.4;0.6;0.8;1;1;1"/>
 </path>
-<path class="stroke-bg" d="M-72.267494,92.01309 A117,117,0,0,1,-86.54202,78.73676 L-48.078903,43.74265 A65,65,0,0,0,-40.14861,51.118385 z" fill="#3178c6" stroke-width="2px">
-<title>TypeScript 57</title>
+<path class="stroke-bg" d="M-75.349434,89.506775 A117,117,0,0,1,-89.39819,75.478226 L-49.665665,41.93235 A65,65,0,0,0,-41.860798,49.725986 z" fill="#3178c6" stroke-width="2px">
+<title>TypeScript 59</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0;0;0;0;0.2;0.4;0.6;0.8;1;1"/>
 </path>
-<path class="stroke-bg" d="M-86.54202,78.73676 A117,117,0,0,1,-0.000000000000028656734,-117 L-0.000000000000015920408,-65 A65,65,0,0,0,-48.078903,43.74265 z" fill="#444444" stroke-width="2px">
+<path class="stroke-bg" d="M-89.39819,75.478226 A117,117,0,0,1,-0.000000000000028656734,-117 L-0.000000000000015920408,-65 A65,65,0,0,0,-49.665665,41.93235 z" fill="#444444" stroke-width="2px">
 <title>other 789</title>
 <animate attributeName="fill-opacity" dur="3s" repeatCount="1" values="0;0;0;0;0;0;0.2;0.4;0.6;0.8;1"/>
 </path>
@@ -3457,7 +3467,7 @@ other
 </g>
 <g>
 <text class="fill-strong" style="font-size:32px;font-weight:bold" text-anchor="end" x="384" y="830">
-2356
+2399
 </text>
 <text class="fill-fg" style="font-size:24px" text-anchor="start" x="394" y="830">
 contributions
@@ -3466,32 +3476,32 @@ contributions
 <path class="fill-fg" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z" fill-rule="evenodd"/>
 </g>
 <text class="fill-fg" style="font-size:32px;font-weight:bold" text-anchor="start" x="650" y="830">
-228
-<title>228</title>
+229
+<title>229</title>
 </text>
 <g transform="translate(736, 802), scale(2)">
 <path class="fill-fg" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z" fill-rule="evenodd"/>
 </g>
 <text class="fill-fg" style="font-size:32px;font-weight:bold" text-anchor="start" x="772" y="830">
-25
-<title>25</title>
+26
+<title>26</title>
 </text>
 <text class="fill-weak" dominant-baseline="hanging" style="font-size:16px" text-anchor="end" x="1260" y="20">
-2025-11-30 / 2026-12-02
+2025-11-30 / 2026-12-03
 </text>
 </g>
 <g>
 <text class="fill-strong" style="font-size:32px;font-weight:bold" text-anchor="start" x="40" y="890">
-7527
+7570
 </text>
 <text class="fill-fg" style="font-size:16px" text-anchor="start" x="40" y="914">
 lifetime contributions
 </text>
 <text class="fill-weak" style="font-size:14px" text-anchor="start" x="40" y="940">
-BIRSAx2 · MultiSafepay · Aarhus, Denmark · joined 2018 · 27 public repos · 218 stars
+BIRSAx2 · MultiSafepay · Aarhus, Denmark · joined 2018 · 27 public repos · 219 stars
 </text>
 <text class="fill-weak" style="font-size:12px" text-anchor="start" x="40" y="958">
-152 issues · 140 PRs · 26 repos contributed to · mouhieddine.dev
+154 issues · 140 PRs · 26 repos contributed to · mouhieddine.dev
 </text>
 <g>
 <rect class="fill-strong" height="36" style="opacity:0.14" width="48.083333333333336" x="40" y="980">
@@ -3503,84 +3513,84 @@ BIRSAx2 · MultiSafepay · Aarhus, Denmark · joined 2018 · 27 public repos · 
 <rect class="fill-strong" height="36" style="opacity:0.12" width="48.083333333333336" x="90.08333333333334" y="980">
 <title>01:00 - 0 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.22" width="48.083333333333336" x="140.16666666666669" y="980">
+<rect class="fill-strong" height="36" style="opacity:0.21" width="48.083333333333336" x="140.16666666666669" y="980">
 <title>02:00 - 9 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.13" width="48.083333333333336" x="190.25" y="980">
 <title>03:00 - 1 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.20" width="48.083333333333336" x="240.33333333333334" y="980">
-<title>04:00 - 7 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.16" width="48.083333333333336" x="240.33333333333334" y="980">
+<title>04:00 - 4 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.29" width="48.083333333333336" x="290.4166666666667" y="980">
-<title>05:00 - 16 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.16" width="48.083333333333336" x="290.4166666666667" y="980">
+<title>05:00 - 4 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.44" width="48.083333333333336" x="340.5" y="980">
-<title>06:00 - 29 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.38" width="48.083333333333336" x="340.5" y="980">
+<title>06:00 - 25 commits</title>
 </rect>
 <text class="fill-weak" style="font-size:11px" text-anchor="start" x="340.5" y="1030">
 06
 </text>
-<rect class="fill-strong" height="36" style="opacity:1.00" width="48.083333333333336" x="390.58333333333337" y="980">
+<rect class="fill-strong" height="36" style="opacity:0.95" width="48.083333333333336" x="390.58333333333337" y="980">
 <title>07:00 - 81 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.80" width="48.083333333333336" x="440.6666666666667" y="980">
-<title>08:00 - 63 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.82" width="48.083333333333336" x="440.6666666666667" y="980">
+<title>08:00 - 68 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.95" width="48.083333333333336" x="490.75" y="980">
-<title>09:00 - 76 commits</title>
+<rect class="fill-strong" height="36" style="opacity:1.00" width="48.083333333333336" x="490.75" y="980">
+<title>09:00 - 86 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.85" width="48.083333333333336" x="540.8333333333334" y="980">
-<title>10:00 - 67 commits</title>
+<title>10:00 - 71 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.58" width="48.083333333333336" x="590.9166666666667" y="980">
-<title>11:00 - 42 commits</title>
+<title>11:00 - 45 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.71" width="48.083333333333336" x="641" y="980">
-<title>12:00 - 54 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.68" width="48.083333333333336" x="641" y="980">
+<title>12:00 - 55 commits</title>
 </rect>
 <text class="fill-weak" style="font-size:11px" text-anchor="start" x="641" y="1030">
 12
 </text>
-<rect class="fill-strong" height="36" style="opacity:0.95" width="48.083333333333336" x="691.0833333333334" y="980">
+<rect class="fill-strong" height="36" style="opacity:0.90" width="48.083333333333336" x="691.0833333333334" y="980">
 <title>13:00 - 76 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.52" width="48.083333333333336" x="741.1666666666667" y="980">
-<title>14:00 - 37 commits</title>
+<title>14:00 - 39 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.64" width="48.083333333333336" x="791.25" y="980">
-<title>15:00 - 48 commits</title>
+<title>15:00 - 51 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.50" width="48.083333333333336" x="841.3333333333334" y="980">
-<title>16:00 - 35 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.49" width="48.083333333333336" x="841.3333333333334" y="980">
+<title>16:00 - 36 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.39" width="48.083333333333336" x="891.4166666666667" y="980">
+<rect class="fill-strong" height="36" style="opacity:0.38" width="48.083333333333336" x="891.4166666666667" y="980">
 <title>17:00 - 25 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.46" width="48.083333333333336" x="941.5" y="980">
-<title>18:00 - 31 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.45" width="48.083333333333336" x="941.5" y="980">
+<title>18:00 - 32 commits</title>
 </rect>
 <text class="fill-weak" style="font-size:11px" text-anchor="start" x="941.5" y="1030">
 18
 </text>
 <rect class="fill-strong" height="36" style="opacity:0.45" width="48.083333333333336" x="991.5833333333334" y="980">
-<title>19:00 - 30 commits</title>
+<title>19:00 - 32 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.27" width="48.083333333333336" x="1041.6666666666667" y="980">
+<rect class="fill-strong" height="36" style="opacity:0.26" width="48.083333333333336" x="1041.6666666666667" y="980">
 <title>20:00 - 14 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.47" width="48.083333333333336" x="1091.75" y="980">
-<title>21:00 - 32 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.37" width="48.083333333333336" x="1091.75" y="980">
+<title>21:00 - 24 commits</title>
 </rect>
-<rect class="fill-strong" height="36" style="opacity:0.19" width="48.083333333333336" x="1141.8333333333335" y="980">
-<title>22:00 - 6 commits</title>
+<rect class="fill-strong" height="36" style="opacity:0.15" width="48.083333333333336" x="1141.8333333333335" y="980">
+<title>22:00 - 3 commits</title>
 </rect>
 <rect class="fill-strong" height="36" style="opacity:0.14" width="48.083333333333336" x="1191.9166666666667" y="980">
 <title>23:00 - 2 commits</title>
 </rect>
 </g>
 <text class="fill-weak" style="font-size:12px" text-anchor="start" x="40" y="972">
-productive hours (UTC + offset) · busiest: 07:00
+productive hours (UTC + offset) · busiest: 09:00
 </text>
 <text class="fill-weak" style="font-size:12px" text-anchor="start" x="40" y="1042">
 repos per language
