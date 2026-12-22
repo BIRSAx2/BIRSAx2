@@ -2147,10 +2147,10 @@ fill-opacity: 0.5;
 <rect class="cont-left-p7-0" height="2.6" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0"/>
 <rect class="cont-right-p7-0" height="2.6" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0"/>
 </g>
-<g transform="translate(1140 777.72)">
-<rect class="cont-top-p7-0" height="18" stroke="none" transform="skewY(-30) skewX(40.89) scale(1 1.15)" width="18" x="0" y="0"/>
-<rect class="cont-left-p7-0" height="2.6" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0"/>
-<rect class="cont-right-p7-0" height="2.6" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0"/>
+<g transform="translate(1140 774.67)">
+<rect class="cont-top-p7-1" height="18" stroke="none" transform="skewY(-30) skewX(40.89) scale(1 1.15)" width="18" x="0" y="0"/>
+<rect class="cont-left-p7-1" height="5.24" stroke="none" transform="skewY(30) scale(1 1.15)" width="18" x="0" y="0"/>
+<rect class="cont-right-p7-1" height="5.24" stroke="none" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" width="18" x="0" y="0"/>
 </g>
 </g>
 <g transform="translate(980, 284.5)">
@@ -2205,7 +2205,7 @@ Commit
 <line class="stroke-weak" style="stroke-dasharray:4 4;stroke-width:1px" x1="29.67" x2="148.36" y1="-9.64" y2="-48.21"/>
 <text class="fill-fg" dominant-baseline="middle" font-size="20.8px" text-anchor="middle" x="185.46" y="-56.4">
 Issue
-<title>95</title>
+<title>96</title>
 </text>
 </g>
 <g class="axis">
@@ -2229,7 +2229,7 @@ Repo
 <title>37</title>
 </text>
 </g>
-<polygon class="radar" points="0,-136.87 88.36,-28.71 51.95,71.5 -49.34,67.9 -76.21,-24.76"/>
+<polygon class="radar" points="0,-136.87 88.49,-28.75 51.95,71.5 -49.34,67.9 -76.21,-24.76"/>
 </g>
 <g transform="translate(40, 520)">
 <g transform="translate(273, 0)">
@@ -2281,7 +2281,7 @@ other
 </g>
 <g>
 <text class="fill-strong" style="font-size:32px;font-weight:bold" text-anchor="end" x="384" y="830">
-2686
+2687
 </text>
 <text class="fill-fg" style="font-size:24px" text-anchor="start" x="394" y="830">
 contributions
@@ -2306,7 +2306,7 @@ contributions
 </g>
 <g>
 <text class="fill-strong" style="font-size:32px;font-weight:bold" text-anchor="start" x="40" y="890">
-7941
+7942
 </text>
 <text class="fill-fg" style="font-size:16px" text-anchor="start" x="40" y="914">
 lifetime contributions
@@ -2315,7 +2315,7 @@ lifetime contributions
 BIRSAx2 · MultiSafepay · Aarhus, Denmark · joined 2018 · 27 public repos · 232 stars
 </text>
 <text class="fill-weak" style="font-size:12px" text-anchor="start" x="40" y="958">
-174 issues · 142 PRs · 25 repos contributed to · mouhieddine.dev
+175 issues · 142 PRs · 26 repos contributed to · mouhieddine.dev
 </text>
 <g>
 <rect class="fill-strong" height="36" style="opacity:0.14" width="48.083333333333336" x="40" y="980">
